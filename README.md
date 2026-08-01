@@ -1,7 +1,5 @@
 # Privacy Policy for Dodge & Win
 
-**Effective Date:** August 1, 2026
-
 Dodge & Win ("the App") respects your privacy. This Privacy Policy explains how the App handles user information.
 
 ## Information We Collect
@@ -26,7 +24,7 @@ The App does not knowingly collect personal information from children.
 
 ## Changes to This Privacy Policy
 
-This Privacy Policy may be updated from time to time. Any changes will be posted on this page with an updated effective date.
+This Privacy Policy may be updated from time to time. Any changes will be posted on this page.
 
 ## Contact Us
 
